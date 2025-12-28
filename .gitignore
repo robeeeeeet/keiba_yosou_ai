@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data (large files, reproducible)
+data/raw/
+data/processed/
+data/models/
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter Notebooks (outputs can be large)
+notebooks/*.ipynb
+!notebooks/.gitkeep
+
+# MCP / Claude Code (local settings only)
+.mcp.json
+.mcp.json.backup.*
+.claude/settings.local.json
+
+# Serena MCP
+.serena/
+
+# OS
+.DS_Store
+Thumbs.db
